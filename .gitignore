@@ -1,0 +1,7 @@
+# Ignore large textbook PDFs
+**/C++ PROGRAMMING D.S Malik 6th Edition.pdf
+**/C-Plus-Plus-How-to-Program-8th-Edition-Paul-Deitel-Harvey-Deitel.pdf
+
+# Compiled headers and temp files
+*.gch
+~$*

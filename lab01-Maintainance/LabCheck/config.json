@@ -1,0 +1,304 @@
+{
+  "lab": "Lab01",
+  "git_repo": "",
+  "git_branch": "main",
+  "share_folder": "",
+  "exact_git": true,
+  "software": [
+    {
+      "name": "Java",
+      "aliases": [
+        "java",
+        "jdk",
+        "jre",
+        "openjdk",
+        "temurin"
+      ],
+      "commands": [
+        "java"
+      ],
+      "winget": "EclipseAdoptium.Temurin.21.JDK"
+    },
+    {
+      "name": "Python",
+      "aliases": [
+        "python 3",
+        "python 2"
+      ],
+      "commands": [
+        "python"
+      ],
+      "winget": "Python.Python.3.12"
+    },
+    {
+      "name": "Node.js",
+      "aliases": [
+        "node.js",
+        "nodejs"
+      ],
+      "commands": [
+        "node"
+      ],
+      "winget": "OpenJS.NodeJS.LTS"
+    },
+    {
+      "name": "Dev-C++",
+      "aliases": [
+        "dev-c++",
+        "dev c++",
+        "bloodshed"
+      ],
+      "commands": [],
+      "winget": null
+    },
+    {
+      "name": "Eclipse",
+      "aliases": [
+        "eclipse"
+      ],
+      "commands": [],
+      "winget": null
+    },
+    {
+      "name": "Android Studio",
+      "aliases": [
+        "android studio"
+      ],
+      "commands": [],
+      "winget": "Google.AndroidStudio"
+    },
+    {
+      "name": "Figma",
+      "aliases": [
+        "figma"
+      ],
+      "commands": [],
+      "winget": "Figma.Figma"
+    },
+    {
+      "name": "Arduino IDE",
+      "aliases": [
+        "arduino"
+      ],
+      "commands": [],
+      "winget": "ArduinoSA.IDE.stable"
+    },
+    {
+      "name": "MySQL",
+      "aliases": [
+        "mysql"
+      ],
+      "commands": [
+        "mysql"
+      ],
+      "winget": "Oracle.MySQL"
+    },
+    {
+      "name": "VS Code",
+      "aliases": [
+        "visual studio code"
+      ],
+      "commands": [
+        "code"
+      ],
+      "winget": "Microsoft.VisualStudioCode"
+    },
+    {
+      "name": "Visual Studio 2022",
+      "aliases": [
+        "visual studio community 2022",
+        "visual studio professional 2022",
+        "visual studio enterprise 2022",
+        "visual studio 2022"
+      ],
+      "commands": [],
+      "winget": "Microsoft.VisualStudio.2022.Community"
+    },
+    {
+      "name": "SSMS",
+      "aliases": [
+        "sql server management studio",
+        "ssms"
+      ],
+      "commands": [],
+      "winget": "Microsoft.SQLServerManagementStudio"
+    },
+    {
+      "name": "Xilinx Vivado",
+      "aliases": [
+        "vivado",
+        "xilinx"
+      ],
+      "commands": [],
+      "winget": null
+    },
+    {
+      "name": "IntelliJ IDEA",
+      "aliases": [
+        "intellij"
+      ],
+      "commands": [],
+      "winget": "JetBrains.IntelliJIDEA.Community"
+    },
+    {
+      "name": "MATLAB",
+      "aliases": [
+        "matlab"
+      ],
+      "commands": [
+        "matlab"
+      ],
+      "winget": null
+    },
+    {
+      "name": "Multisim",
+      "aliases": [
+        "multisim"
+      ],
+      "commands": [],
+      "winget": null
+    },
+    {
+      "name": "Miniconda",
+      "aliases": [
+        "miniconda"
+      ],
+      "commands": [
+        "conda"
+      ],
+      "winget": "Anaconda.Miniconda3"
+    },
+    {
+      "name": "MS Office",
+      "aliases": [
+        "microsoft office",
+        "microsoft 365",
+        "office professional",
+        "office standard"
+      ],
+      "commands": [],
+      "winget": null
+    },
+    {
+      "name": "VirtualBox / VMware",
+      "aliases": [
+        "virtualbox",
+        "vmware"
+      ],
+      "commands": [],
+      "winget": "Oracle.VirtualBox"
+    },
+    {
+      "name": "Git",
+      "aliases": [
+        "git version",
+        "git for windows",
+        "git"
+      ],
+      "commands": [
+        "git"
+      ],
+      "winget": "Git.Git"
+    },
+    {
+      "name": "Postman",
+      "aliases": [
+        "postman"
+      ],
+      "commands": [],
+      "winget": "Postman.Postman"
+    },
+    {
+      "name": "WinRAR",
+      "aliases": [
+        "winrar"
+      ],
+      "commands": [],
+      "winget": "RARLab.WinRAR"
+    },
+    {
+      "name": "Notepad++",
+      "aliases": [
+        "notepad++"
+      ],
+      "commands": [],
+      "winget": "Notepad++.Notepad++"
+    },
+    {
+      "name": "Wireshark",
+      "aliases": [
+        "wireshark"
+      ],
+      "commands": [],
+      "winget": "WiresharkFoundation.Wireshark"
+    },
+    {
+      "name": "PuTTY",
+      "aliases": [
+        "putty"
+      ],
+      "commands": [
+        "putty"
+      ],
+      "winget": "PuTTY.PuTTY"
+    },
+    {
+      "name": "Emu8086",
+      "aliases": [
+        "emu8086"
+      ],
+      "commands": [],
+      "winget": null
+    },
+    {
+      "name": "Adobe XD",
+      "aliases": [
+        "adobe xd"
+      ],
+      "commands": [],
+      "winget": null
+    },
+    {
+      "name": "Flutter",
+      "aliases": [
+        "flutter"
+      ],
+      "commands": [
+        "flutter"
+      ],
+      "winget": null
+    },
+    {
+      "name": "PyCharm IDE",
+      "aliases": [
+        "pycharm"
+      ],
+      "commands": [],
+      "winget": "JetBrains.PyCharm.Community"
+    },
+    {
+      "name": "Cisco Packet Tracer",
+      "aliases": [
+        "packet tracer"
+      ],
+      "commands": [],
+      "winget": null
+    },
+    {
+      "name": "XAMPP",
+      "aliases": [
+        "xampp"
+      ],
+      "commands": [],
+      "winget": "ApacheFriends.Xampp.8.2"
+    },
+    {
+      "name": "Proteus Design Suite",
+      "aliases": [
+        "proteus"
+      ],
+      "commands": [],
+      "winget": null
+    }
+  ]
+}
