@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>C++ Programming · Course Hub</title>
+<meta name="description" content="Everything for the C++ programming course: Lecture 0 recap, books, practice platforms, tools, install guides and lab handouts.">
+<style>
+  :root{--paper:#F6F3EC;--ink:#141414;--ikb:#002FA7;--ikb-soft:#DCE3F7;--mid:#5F5B53;--hair:#D6D0C2;--tint:#ECE7DB;--term:#0F1419;--term-fg:#E6EDF3;--term-dim:#8B949E;--ok:#7EE787;
+        --sans:"Segoe UI",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;--mono:"Cascadia Code","Cascadia Mono",Consolas,"JetBrains Mono",Menlo,monospace}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.55;
+       background-image:radial-gradient(var(--hair) 1px,transparent 1px);background-size:28px 28px}
+  a{color:var(--ikb)}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  header{background:var(--ikb);color:#fff;background-image:none;padding:56px 0 44px;position:relative;overflow:hidden}
+  header::after{content:"";position:absolute;right:-60px;top:-60px;width:320px;height:320px;border:2px solid rgba(255,255,255,.25);border-radius:50%}
+  header::before{content:"";position:absolute;right:40px;bottom:-120px;width:220px;height:220px;border:2px solid rgba(255,255,255,.18);border-radius:50%}
+  .kicker{font-family:var(--mono);font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#B9C6FF;margin:0 0 14px}
+  header h1{font-size:clamp(32px,5vw,54px);line-height:1.08;margin:0 0 14px;font-weight:700;letter-spacing:-.01em}
+  header p{max-width:640px;margin:0;font-size:18px;color:#E6ECFF}
+  nav{position:sticky;top:0;z-index:5;background:rgba(246,243,236,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--hair)}
+  nav .wrap{display:flex;gap:4px;overflow-x:auto;padding:8px 20px;scrollbar-width:none}
+  nav .wrap::-webkit-scrollbar{display:none}
+  nav a{font-family:var(--mono);font-size:13px;letter-spacing:.04em;color:var(--ink);text-decoration:none;padding:8px 12px;border-radius:999px;white-space:nowrap}
+  nav a:hover,nav a:focus{background:var(--ikb-soft);color:var(--ikb)}
+  main{padding:36px 0 60px}
+  section{padding:30px 0;border-top:1px solid var(--hair)}
+  section:first-of-type{border-top:0;padding-top:0}
+  h2{font-size:clamp(24px,3.2vw,32px);margin:0 0 6px;letter-spacing:-.01em}
+  h2 .n{font-family:var(--mono);color:var(--ikb);font-size:.7em;vertical-align:.35em;margin-right:10px}
+  h3{font-size:18px;margin:22px 0 8px}
+  .lead{color:var(--mid);margin:0 0 20px;max-width:720px}
+  .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+  .card{background:#fff;border:1px solid var(--hair);border-top:4px solid var(--ikb);padding:18px 18px 16px;border-radius:6px}
+  .card h4{margin:0 0 6px;font-size:17px}
+  .card p{margin:0;color:var(--mid);font-size:15px}
+  .card .tag{display:inline-block;font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ikb);margin-bottom:8px}
+  .card ul{margin:6px 0 0;padding-left:18px;font-size:15px}
+  .card li{margin:4px 0}
+  .card.dark{background:var(--term);color:var(--term-fg);border-color:var(--term);border-top-color:var(--ikb)}
+  .card.dark h4{color:#fff}
+  .card.dark p{color:var(--term-dim)}
+  pre{background:var(--term);color:var(--term-fg);border-radius:8px;padding:16px 18px;overflow-x:auto;font-family:var(--mono);font-size:14.5px;line-height:1.6;margin:10px 0 0}
+  pre .c{color:var(--term-dim)} pre .k{color:#FF7B72} pre .s{color:#A5D6FF} pre .p{color:#7EE787}
+  code{font-family:var(--mono);font-size:.92em;background:var(--tint);padding:1px 6px;border-radius:4px}
+  pre code{background:none;padding:0}
+  .note{background:var(--ikb-soft);border-left:4px solid var(--ikb);padding:14px 16px;border-radius:4px;margin:18px 0}
+  .note p{margin:0}
+  table{width:100%;border-collapse:collapse;font-size:15.5px;margin-top:8px}
+  th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--hair);vertical-align:top}
+  th{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--ikb)}
+  .pill{display:inline-block;font-family:var(--mono);font-size:12px;padding:2px 9px;border-radius:999px;background:var(--tint);color:var(--ink);margin:2px 4px 2px 0}
+  .search{width:100%;padding:12px 14px;font:inherit;font-size:16px;border:1px solid var(--hair);border-radius:6px;background:#fff;margin:6px 0 14px}
+  .credits{font-size:13.5px;color:var(--mid)}
+  footer{border-top:1px solid var(--hair);padding:28px 0 48px;color:var(--mid);font-size:14px}
+  .cols{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+  @media print{nav,.search{display:none}body{background:#fff}header{background:#fff;color:#000}header p{color:#333}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <p class="kicker">C++ Programming · Course hub</p>
+    <h1>Everything for this course, on one page.</h1>
+    <p>The Lecture 0 recap, the bookshelf, practice platforms, tools, install guides for g++, and the lab handouts. Bookmark it — it grows with the course.</p>
+  </div>
+</header>
+<nav><div class="wrap">
+  <a href="#start">Quick start</a><a href="#recap">Lecture 0 recap</a><a href="#books">Books</a><a href="#practice">Practice</a><a href="#tools">Tools</a><a href="#build">Build</a><a href="#lab0">Lab 0 · Scratch</a><a href="#roadmap">Roadmap</a><a href="#credits">Credits</a>
+</div></nav>
+<main class="wrap">
+
+<section id="start">
+  <p class="kicker" style="color:var(--ikb)">01 · Quick start</p>
+  <h2>Install g++, compile your first program</h2>
+  <p class="lead">Three commands, no IDE. Once this works on your machine you can compile C++ anywhere — Linux servers, Raspberry Pi, the lab PCs.</p>
+  <div class="cols">
+    <div class="card"><span class="tag">Windows</span>
+      <h4>Option A · MSYS2 (recommended)</h4>
+      <p>Install from <a href="https://www.msys2.org">msys2.org</a>, open the <b>MSYS2 UCRT64</b> terminal and run the first line below. Option B: <a href="https://learn.microsoft.com/windows/wsl/install">WSL</a> (<code>wsl --install</code>), then use the Linux command.</p>
+      <pre><code><span class="c"># MSYS2 UCRT64 terminal</span>
+pacman -S mingw-w64-ucrt-x86_64-gcc
+<span class="c"># check</span>
+g++ --version</code></pre></div>
+    <div class="card"><span class="tag">macOS</span>
+      <h4>Xcode command-line tools</h4>
+      <p>Opens a dialog the first time; wait for it to finish. (Apple's compiler is Clang but it answers to <code>g++</code> and compiles standard C++.)</p>
+      <pre><code>xcode-select --install
+g++ --version</code></pre></div>
+    <div class="card"><span class="tag">Ubuntu · Debian · WSL</span>
+      <h4>GNU Compiler Collection</h4>
+      <p>The same compiler used in the lecture demo.</p>
+      <pre><code>sudo apt update
+sudo apt install g++
+g++ --version</code></pre></div>
+  </div>
+  <h3>hello.cpp — compile and run</h3>
+  <div class="cols">
+    <div class="card dark"><span class="tag" style="color:#B9C6FF">hello.cpp</span>
+<pre><code><span class="c">// hello.cpp — your first C++ program</span>
+<span class="k">#include</span> <span class="s">&lt;iostream&gt;</span>
+
+<span class="k">int</span> main() {
+    std::cout &lt;&lt; <span class="s">"Hello, world!"</span> &lt;&lt; std::endl;
+    <span class="k">return</span> <span class="p">0</span>;
+}</code></pre></div>
+    <div class="card dark"><span class="tag" style="color:#B9C6FF">terminal</span>
+<pre><code><span class="p">$</span> g++ -Wall -std=c++20 hello.cpp -o hello
+<span class="p">$</span> ./hello
+Hello, world!</code></pre>
+      <p style="margin-top:12px"><code style="background:#1F2937;color:#E6EDF3">-Wall</code> turns on helpful warnings · <code style="background:#1F2937;color:#E6EDF3">-std=c++20</code> selects the modern standard. No output after compiling means success.</p></div>
+  </div>
+  <div class="note"><p><b>Editor:</b> any plain-text editor works. <a href="https://code.visualstudio.com">Visual Studio Code</a> with the “C/C++” extension is the most popular free choice. No compiler? Use <a href="https://www.onlinegdb.com/online_c++_compiler">OnlineGDB</a> or <a href="https://godbolt.org">Compiler Explorer</a> in the browser.</p></div>
+</section>
+
+<section id="recap">
+  <p class="kicker" style="color:var(--ikb)">02 · Lecture 0 recap</p>
+  <h2>What we covered in the first hour</h2>
+  <p class="lead">Six stops. If you can explain each line below to a friend, you understood the lecture.</p>
+  <table>
+    <tr><th>Stop</th><th>The one idea</th><th>Remember</th></tr>
+    <tr><td>What a program is</td><td>A recipe for a very fast, very literal cook: exact steps, strict order, no assumptions.</td><td>A computer does what you <i>say</i>, never what you <i>meant</i>.</td></tr>
+    <tr><td>A short history</td><td>Machine code → assembly → high-level languages. C (1972, Dennis Ritchie). C++ (1979–85, Bjarne Stroustrup at Bell Labs) = C's speed + Simula's classes.</td><td>New international standard every three years since 2011 (C++23 now, C++26 next).</td></tr>
+    <tr><td>Why C++</td><td>Total control with nothing wasted: raw machine code, you own the memory, no garbage collector.</td><td>“You don't pay for what you don't use.”</td></tr>
+    <tr><td>Where it runs</td><td>Game engines (Unreal), browsers (Chrome, Firefox, WebKit), Windows and macOS, Photoshop, MySQL, Google's core, CUDA on GPUs, Arduino, Mars rovers, medical imaging.</td><td>TIOBE Dec 2026: #4, 8.04%.</td></tr>
+    <tr><td>How programmers think</td><td>Procedural (recipe), object-oriented (objects with data + behaviour), functional (transform values). C++ is multi-paradigm.</td><td>Coder → programmer → engineer: the difference is how much of the problem you own.</td></tr>
+    <tr><td>Your first program</td><td>Preprocessor → compiler → assembler → linker. 7 lines become 37,292 after the preprocessor, and a 17 KB executable at the end.</td><td>Read errors from the top; fix the first one; compile again.</td></tr>
+  </table>
+</section>
+
+<section id="books">
+  <p class="kicker" style="color:var(--ikb)">03 · The bookshelf</p>
+  <h2>Start easy, go deeper, learn free</h2>
+  <p class="lead">One main text, two alternatives, and four free resources that are better than most paid ones.</p>
+  <div class="grid">
+    <div class="card"><span class="tag">Main text · start here</span>
+      <h4>D. S. Malik — C++ Programming: From Problem Analysis to Program Design</h4>
+      <p>Short chapters, plain language, a worked example for every concept. The course follows its order.</p>
+      <p style="margin-top:8px">Next in the same voice: <b>C++ Programming: Program Design Including Data Structures</b> — when you reach arrays, classes and beyond.</p></div>
+    <div class="card"><span class="tag">Gentler alternative</span>
+      <h4>Tony Gaddis — Starting Out with C++: From Control Structures through Objects</h4>
+      <p>Very gradual, lots of small examples and exercises. Good if Malik feels too dense.</p></div>
+    <div class="card"><span class="tag">From the creator · deeper</span>
+      <h4>Bjarne Stroustrup — Programming: Principles and Practice Using C++ (3rd ed., 2024)</h4>
+      <p>Written for beginners by the man who invented the language. Free chapters and support code at <a href="https://www.stroustrup.com/programming.html">stroustrup.com</a>.</p></div>
+    <div class="card"><span class="tag">Reference · later</span>
+      <h4>C++ Primer (Lippman, Lajoie, Moo) · Effective C++ (Scott Meyers)</h4>
+      <p>Primer is the thorough reference once you know the basics. Effective C++ is the classic on writing it well — read it after this course.</p></div>
+    <div class="card"><span class="tag">Free · online</span>
+      <h4><a href="https://www.learncpp.com">learncpp.com</a></h4>
+      <p>The best free C++ tutorial on the internet. Short lessons, a quiz after every one. Use it as your second explanation of anything from class.</p></div>
+    <div class="card"><span class="tag">Free · online</span>
+      <h4><a href="https://en.cppreference.com">cppreference.com</a> · <a href="https://hackingcpp.com">hackingcpp.com</a></h4>
+      <p>cppreference is the dictionary — exact, complete, terse. Hacking C++ has one-page cheat sheets for everything.</p></div>
+    <div class="card"><span class="tag">Free · book</span>
+      <h4>Bruce Eckel — Thinking in C++ (Volumes 1 &amp; 2)</h4>
+      <p>A full textbook released free by its author. Available from the author's <a href="https://mindview.com/Books/TICPP/ThinkingInCPP2e.html">MindView site</a>.</p></div>
+    <div class="card"><span class="tag">Free · video</span>
+      <h4>Conference talks &amp; YouTube</h4>
+      <p><a href="https://www.youtube.com/@TheCherno">The Cherno's C++ series</a> for visual, hands-on explanations; <a href="https://cppcon.org">CppCon</a> talks on YouTube when you want to hear professionals think.</p></div>
+  </div>
+</section>
+
+<section id="practice">
+  <p class="kicker" style="color:var(--ikb)">04 · Practice</p>
+  <h2>Ten small problems beat one big one</h2>
+  <p class="lead">Solve a little every day. Start easy and stay until it feels boring — then move up.</p>
+  <input class="search" id="q" type="search" placeholder="Filter resources… (e.g. 'games', 'beginner', 'browser')" oninput="f(this.value)">
+  <div class="grid" id="res">
+    <div class="card" data-k="beginner quiz tutorial lesson"><span class="tag">Start here</span><h4><a href="https://www.learncpp.com">learncpp.com</a></h4><p>A quiz after every lesson. Do them all — they are designed to catch exactly the mistakes beginners make.</p></div>
+    <div class="card" data-k="exercises graded beginner"><span class="tag">Exercises</span><h4><a href="https://www.hackerrank.com/domains/cpp">HackerRank · C++ track</a></h4><p>Graded problems from “Hello World” to STL. Instant feedback on hidden tests.</p></div>
+    <div class="card" data-k="interview problems easy medium"><span class="tag">Problems</span><h4><a href="https://leetcode.com/problemset/">LeetCode</a></h4><p>Filter by “Easy” and language C++. Interview-style problems; 15 minutes a day is plenty at first.</p></div>
+    <div class="card" data-k="mentored exercises feedback"><span class="tag">Mentored</span><h4><a href="https://exercism.org/tracks/cpp">Exercism · C++ track</a></h4><p>Free exercises with human mentors who comment on your code. The best way to learn good habits early.</p></div>
+    <div class="card" data-k="competitive contest algorithms"><span class="tag">Competitive</span><h4><a href="https://codeforces.com">Codeforces</a> · <a href="https://cses.fi/problemset/">CSES Problem Set</a></h4><p>Timed contests and a clean list of 300 classic problems. For when you want a challenge.</p></div>
+    <div class="card" data-k="math puzzles beginner"><span class="tag">Puzzles</span><h4><a href="https://projecteuler.net">Project Euler</a> · <a href="https://www.codewars.com">Codewars</a></h4><p>Maths-flavoured puzzles and short “kata”. Fun warm-ups before labs.</p></div>
+    <div class="card" data-k="browser online compiler no install"><span class="tag">In the browser</span><h4><a href="https://www.onlinegdb.com/online_c++_compiler">OnlineGDB</a> · <a href="https://godbolt.org">Compiler Explorer</a></h4><p>Compile without installing anything. Compiler Explorer also shows the machine code your C++ turns into.</p></div>
+    <div class="card" data-k="reference dictionary standard library"><span class="tag">Reference</span><h4><a href="https://en.cppreference.com">cppreference</a> · <a href="https://isocpp.org">isocpp.org</a></h4><p>The precise meaning of everything in the standard library, and the official C++ Foundation site with FAQs and getting-started guides.</p></div>
+    <div class="card" data-k="help questions answers etiquette"><span class="tag">Getting help</span><h4><a href="https://stackoverflow.com/questions/tagged/c%2B%2B">Stack Overflow · c++</a></h4><p>Search first — your error has been answered. When you ask: show the code, the error, and what you expected.</p></div>
+    <div class="card" data-k="cheat sheets reference one page"><span class="tag">Cheat sheets</span><h4><a href="https://hackingcpp.com">hackingcpp.com</a></h4><p>One-page diagrams for containers, algorithms, lambdas, smart pointers. Print them.</p></div>
+  </div>
+</section>
+
+<section id="tools">
+  <p class="kicker" style="color:var(--ikb)">05 · Tools</p>
+  <h2>The professional toolkit</h2>
+  <div class="grid">
+    <div class="card"><span class="tag">Editor</span><h4><a href="https://code.visualstudio.com">Visual Studio Code</a></h4><p>Free, fast, everywhere. Add the “C/C++” extension (Microsoft) and optionally “CMake Tools”.</p></div>
+    <div class="card"><span class="tag">Compiler</span><h4><a href="https://gcc.gnu.org/">GNU g++</a> · <a href="https://clang.llvm.org/">Clang</a></h4><p>Both are excellent and free. This course uses g++; everything works the same with clang++.</p></div>
+    <div class="card"><span class="tag">Windows</span><h4><a href="https://www.msys2.org">MSYS2</a> · <a href="https://learn.microsoft.com/windows/wsl/install">WSL</a></h4><p>The two clean ways to get a real g++ on Windows. (Dev-C++ bundles an old copy of the same compiler.)</p></div>
+    <div class="card"><span class="tag">Build system · later</span><h4><a href="https://cmake.org">CMake</a></h4><p>How real projects with many files are built. We introduce it once your programs have more than one file.</p></div>
+    <div class="card"><span class="tag">Debugger · later</span><h4>GDB · <a href="https://code.visualstudio.com/docs/cpp">VS Code debugging</a></h4><p>Stop a program mid-run and look at every variable. The single most useful skill after “read the error”.</p></div>
+    <div class="card"><span class="tag">Version control</span><h4><a href="https://git-scm.com">Git</a> · <a href="https://github.com">GitHub</a></h4><p>Keep every version of your code. You will submit labs with it.</p></div>
+  </div>
+</section>
+
+<section id="build">
+  <p class="kicker" style="color:var(--ikb)">06 · Build with C++</p>
+  <h2>Things you can make, from week one to final project</h2>
+  <div class="grid">
+    <div class="card"><span class="tag">Hardware</span><h4><a href="https://www.arduino.cc/en/software">Arduino IDE</a> · <a href="https://www.raspberrypi.com/products/raspberry-pi-pico/">Raspberry Pi Pico</a></h4><p>Arduino sketches are C++. A €10 board and a USB cable and you can blink lights, read sensors, drive motors.</p></div>
+    <div class="card"><span class="tag">2D games</span><h4><a href="https://www.sfml-dev.org">SFML</a> · <a href="https://www.raylib.com">raylib</a></h4><p>Simple, friendly libraries for graphics, sound and input. Pong in a weekend, a platformer by the final project.</p></div>
+    <div class="card"><span class="tag">3D games</span><h4><a href="https://www.unrealengine.com">Unreal Engine</a> · <a href="https://godotengine.org">Godot</a></h4><p>Both engines are built in C++. Unreal lets you write gameplay in C++ too.</p></div>
+    <div class="card"><span class="tag">Graphics</span><h4><a href="https://learnopengl.com">LearnOpenGL</a></h4><p>The classic free course on modern graphics programming — in C++.</p></div>
+    <div class="card"><span class="tag">GPU</span><h4><a href="https://developer.nvidia.com/cuda-downloads">CUDA Toolkit</a></h4><p>NVIDIA's platform for programming thousands of GPU cores in C++. Needs an NVIDIA GPU.</p></div>
+    <div class="card"><span class="tag">AI &amp; science</span><h4><a href="https://www.tensorflow.org">TensorFlow</a> · <a href="https://root.cern">CERN ROOT</a></h4><p>Both have C++ cores. Great final-project material for the curious.</p></div>
+  </div>
+</section>
+
+<section id="lab0">
+  <p class="kicker" style="color:var(--ikb)">07 · Lab 0 · Scratch</p>
+  <h2>Logic first, syntax later</h2>
+  <p class="lead">Open <a href="https://scratch.mit.edu">scratch.mit.edu</a> in any browser — nothing to install. Build these three in order; each one teaches an idea you will write in C++ next week.</p>
+  <div class="grid">
+    <div class="card"><span class="tag">10 min · loops</span><h4>1 · Make the cat dance</h4><p><span class="pill">when ⚑ clicked</span><span class="pill">repeat 10</span><span class="pill">next costume</span><span class="pill">play sound</span><br>Switch costumes inside a loop. This is a <b>for loop</b>.</p></div>
+    <div class="card"><span class="tag">15 min · variables</span><h4>2 · Draw a spiral</h4><p><span class="pill">pen down</span><span class="pill">move (steps)</span><span class="pill">turn 15°</span><span class="pill">change steps by 2</span><br>A variable that grows each pass. This is <b>x = x + 2</b>.</p></div>
+    <div class="card"><span class="tag">20 min · conditionals &amp; events</span><h4>3 · Build a maze game</h4><p><span class="pill">when arrow key pressed</span><span class="pill">if touching wall → go back to start</span><span class="pill">if touching goal → say “You win!”</span><br>Keyboard events and <b>if / else</b>.</p></div>
+  </div>
+  <div class="note"><p>Finished early? Add a score, a timer, or a second level. Stuck? Put blocks together out loud in words first — “when this happens, do that, repeat until…” — then find the blocks that match.</p></div>
+</section>
+
+<section id="roadmap">
+  <p class="kicker" style="color:var(--ikb)">08 · Roadmap</p>
+  <h2>Where the course is heading</h2>
+  <p class="lead">Eight stops, ending in a complete console project of your own.</p>
+  <div class="grid">
+    <div class="card"><span class="tag">01</span><h4>Fundamentals</h4><p>Variables, input and output, data types. <i>Malik ch. 2–4</i></p></div>
+    <div class="card"><span class="tag">02</span><h4>Decisions</h4><p>if, else, switch. <i>Malik ch. 4–5</i></p></div>
+    <div class="card"><span class="tag">03</span><h4>Loops</h4><p>for, while, do-while; patterns and totals. <i>Malik ch. 5</i></p></div>
+    <div class="card"><span class="tag">04</span><h4>Functions</h4><p>Divide and conquer; parameters, return values. <i>Malik ch. 6–7</i></p></div>
+    <div class="card"><span class="tag">05</span><h4>Arrays &amp; strings</h4><p>Many values at once; searching and sorting. <i>Malik ch. 8–10</i></p></div>
+    <div class="card"><span class="tag">06</span><h4>Classes &amp; objects</h4><p>Your own types: data with behaviour. <i>Malik ch. 12–14</i></p></div>
+    <div class="card"><span class="tag">07</span><h4>Pointers &amp; memory</h4><p>Addresses, dynamic memory, the hardware-friendly part. <i>Malik ch. 11–15</i></p></div>
+    <div class="card"><span class="tag">08</span><h4>STL + final project</h4><p>vector, string, algorithms, maps — then your own program: a game, a gradebook or a simulator.</p></div>
+  </div>
+  <p class="credits">Chapter numbers follow D. S. Malik, <i>C++ Programming: From Problem Analysis to Program Design</i>; they may shift by one between editions.</p>
+</section>
+
+<section id="credits">
+  <p class="kicker" style="color:var(--ikb)">09 · Sources &amp; credits</p>
+  <h2>Where the lecture's facts and photos come from</h2>
+  <p class="lead">Facts on the slides were checked in December 2026. Photographs are used under their licences; the credits are repeated here.</p>
+  <div class="cols"><div class="card"><h4>Facts</h4><ul>
+    <li>C++ history (1979 “C with Classes”, 1983 name, 1985 release, standards): <a href="https://en.cppreference.com/w/cpp/language/history">cppreference — History of C++</a>; B. Stroustrup, “A History of C++: 1979–1991”.</li>
+    <li>Language popularity (Dec 2026): <a href="https://www.tiobe.com/tiobe-index">TIOBE Index</a> — Python 22.49%, C 12.13%, Java 9.39%, C++ 8.04%.</li>
+    <li>Compile-pipeline numbers (37,292 preprocessed lines, 17 KB executable) were produced by compiling the lecture's <code>hello.cpp</code> with g++ 14.2.0.</li>
+    <li>Scratch (MIT Media Lab, 2007) and CUDA (NVIDIA, 2007): official project sites.</li>
+  </ul></div>
+  <div class="card"><h4>Photographs · Wikimedia Commons</h4><ul>
+    <li>Curiosity rover self-portrait — NASA / JPL-Caltech / MSSS, public domain.</li>
+    <li>Graphics card — PantheraLeo1359531, CC BY 4.0.</li>
+    <li>Utah Data Center — Swilsonmc, CC BY-SA 3.0.</li>
+    <li>Game controller — Evan-Amos, public domain.</li>
+    <li>Arduino logo — Arduino, public domain. TensorFlow logo — Google, public domain.</li>
+  </ul></div></div>
+</section>
+</main>
+<footer><div class="wrap">C++ Programming · Course hub · Built for Lecture 0 · Last updated 31 December 2026 · Suggestions for a missing resource? Tell your instructor.</div></footer>
+<script>
+function f(v){v=v.trim().toLowerCase();document.querySelectorAll('#res .card').forEach(c=>{c.style.display=(!v||c.dataset.k.includes(v)||c.textContent.toLowerCase().includes(v))?'':'none'})}
+</script>
+</body>
+</html>

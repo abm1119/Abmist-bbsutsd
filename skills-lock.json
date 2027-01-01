@@ -1,0 +1,194 @@
+{
+  "skills": {
+    "baoyu-article-illustrator": {
+      "commit": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c",
+      "computedHash": "c4074f730816a79f0233e734e45ec8602f09551325f7f0272694d06c38241f2f",
+      "skillPath": "skills/baoyu-article-illustrator/SKILL.md",
+      "source": "JimLiu/baoyu-skills",
+      "sourceType": "github"
+    },
+    "baoyu-comic": {
+      "commit": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c",
+      "computedHash": "7fc1e27ac52d0ec83c214884dc9b211b9d236de7c7d025013c992d2240850a78",
+      "skillPath": "skills/baoyu-comic/SKILL.md",
+      "source": "JimLiu/baoyu-skills",
+      "sourceType": "github"
+    },
+    "baoyu-compress-image": {
+      "commit": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c",
+      "computedHash": "4a479c1d7209c5b01717e90fb3d7961293b5fa408f2c7b6988d16ad1d66c2a2a",
+      "skillPath": "skills/baoyu-compress-image/SKILL.md",
+      "source": "JimLiu/baoyu-skills",
+      "sourceType": "github"
+    },
+    "baoyu-cover-image": {
+      "commit": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c",
+      "computedHash": "e5808121a0484ad7c07ad5a61ed1bc3b5081ae0b55cee6f5a777840aa754e4d2",
+      "skillPath": "skills/baoyu-cover-image/SKILL.md",
+      "source": "JimLiu/baoyu-skills",
+      "sourceType": "github"
+    },
+    "baoyu-danger-gemini-web": {
+      "commit": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c",
+      "computedHash": "8100d679de77e9b7513dd4758044b8b5e210f2e0eef30043a575e81f39f45f48",
+      "skillPath": "skills/baoyu-danger-gemini-web/SKILL.md",
+      "source": "JimLiu/baoyu-skills",
+      "sourceType": "github"
+    },
+    "baoyu-danger-x-to-markdown": {
+      "commit": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c",
+      "computedHash": "03de3c2be5254dbeec8afa4a5b38d6eda9d26596aa67553d937439fc94a0c023",
+      "skillPath": "skills/baoyu-danger-x-to-markdown/SKILL.md",
+      "source": "JimLiu/baoyu-skills",
+      "sourceType": "github"
+    },
+    "baoyu-diagram": {
+      "commit": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c",
+      "computedHash": "2603a218217d175fa2b530c79eaa66dbb1467ee2a51015d88561247e67a5ee65",
+      "skillPath": "skills/baoyu-diagram/SKILL.md",
+      "source": "JimLiu/baoyu-skills",
+      "sourceType": "github"
+    },
+    "baoyu-electron-extract": {
+      "commit": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c",
+      "computedHash": "c3856e6657a6cbef0e3b7dece1fe099a80f1439e89e7e2353877400580a00276",
+      "skillPath": "skills/baoyu-electron-extract/SKILL.md",
+      "source": "JimLiu/baoyu-skills",
+      "sourceType": "github"
+    },
+    "baoyu-format-markdown": {
+      "commit": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c",
+      "computedHash": "e1819351cdb862a6387e0a98abba63526cac23ead71246f4fc0f21a941763cbc",
+      "skillPath": "skills/baoyu-format-markdown/SKILL.md",
+      "source": "JimLiu/baoyu-skills",
+      "sourceType": "github"
+    },
+    "baoyu-image-gen": {
+      "commit": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c",
+      "computedHash": "b80f9135cb85939d34599d0dfa28ee58c229cd3e7b61ccc6cc916856c9acb551",
+      "skillPath": "skills/baoyu-image-gen/SKILL.md",
+      "source": "JimLiu/baoyu-skills",
+      "sourceType": "github"
+    },
+    "baoyu-infographic": {
+      "commit": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c",
+      "computedHash": "06e741635ae2f5db7133b69eeea0af1583436e2be364e6e6afc8b20dc9f74ce4",
+      "skillPath": "skills/baoyu-infographic/SKILL.md",
+      "source": "JimLiu/baoyu-skills",
+      "sourceType": "github"
+    },
+    "baoyu-markdown-to-html": {
+      "commit": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c",
+      "computedHash": "610092cf2db41b89574827d50e131bb261015e946086d643ffbf1e24104dc077",
+      "skillPath": "skills/baoyu-markdown-to-html/SKILL.md",
+      "source": "JimLiu/baoyu-skills",
+      "sourceType": "github"
+    },
+    "baoyu-podcast-summary": {
+      "commit": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c",
+      "computedHash": "6860ebaae839b471e991eeedade70850a1995769861381bf7f2cb14a47f361ef",
+      "skillPath": "skills/baoyu-podcast-summary/SKILL.md",
+      "source": "JimLiu/baoyu-skills",
+      "sourceType": "github"
+    },
+    "baoyu-post-to-wechat": {
+      "commit": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c",
+      "computedHash": "e5d8c2ec125e24fc0f1618271e5987cf465cd733dcefee6c7f2de31bdfdc5019",
+      "skillPath": "skills/baoyu-post-to-wechat/SKILL.md",
+      "source": "JimLiu/baoyu-skills",
+      "sourceType": "github"
+    },
+    "baoyu-post-to-weibo": {
+      "commit": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c",
+      "computedHash": "43ffe8d1cea8124a8eb68ae859879a576879662976b87865bd32fc109071d079",
+      "skillPath": "skills/baoyu-post-to-weibo/SKILL.md",
+      "source": "JimLiu/baoyu-skills",
+      "sourceType": "github"
+    },
+    "baoyu-post-to-x": {
+      "commit": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c",
+      "computedHash": "8a84fb26b027c0b7de8154da19b687fcb9f736cd62b54eb4511e333a61223508",
+      "skillPath": "skills/baoyu-post-to-x/SKILL.md",
+      "source": "JimLiu/baoyu-skills",
+      "sourceType": "github"
+    },
+    "baoyu-slide-deck": {
+      "commit": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c",
+      "computedHash": "42ab3b7e93f77ed31de327865447115328afd85f699c202627e37b437f2c93ae",
+      "skillPath": "skills/baoyu-slide-deck/SKILL.md",
+      "source": "JimLiu/baoyu-skills",
+      "sourceType": "github"
+    },
+    "baoyu-translate": {
+      "commit": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c",
+      "computedHash": "3d311b43d8dfc5da0c0af49cc5fdf94d302e683bc55bb40078479d1b5ea1eec6",
+      "skillPath": "skills/baoyu-translate/SKILL.md",
+      "source": "JimLiu/baoyu-skills",
+      "sourceType": "github"
+    },
+    "baoyu-url-to-markdown": {
+      "commit": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c",
+      "computedHash": "c5652ee12b857f7efa6165dc20668b7bc567c57b722fbc0eaf2fcfeb8a995644",
+      "skillPath": "skills/baoyu-url-to-markdown/SKILL.md",
+      "source": "JimLiu/baoyu-skills",
+      "sourceType": "github"
+    },
+    "baoyu-wechat-summary": {
+      "commit": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c",
+      "computedHash": "20744a82e852b0c0fd1432f60dba705f911a6a19ed575d64a38bea7ca2758d2d",
+      "skillPath": "skills/baoyu-wechat-summary/SKILL.md",
+      "source": "JimLiu/baoyu-skills",
+      "sourceType": "github"
+    },
+    "baoyu-xhs-images": {
+      "commit": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c",
+      "computedHash": "b066d173557ae62f90708c1898dd6c7e4a2b612e4dfbc91fae6d44b5dc3dd9ec",
+      "skillPath": "skills/baoyu-xhs-images/SKILL.md",
+      "source": "JimLiu/baoyu-skills",
+      "sourceType": "github"
+    },
+    "baoyu-youtube-transcript": {
+      "commit": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c",
+      "computedHash": "91f17e97ca2b82a6a34fc9fd30710121d9f93907982af75f9b8eef244af620e0",
+      "skillPath": "skills/baoyu-youtube-transcript/SKILL.md",
+      "source": "JimLiu/baoyu-skills",
+      "sourceType": "github"
+    },
+    "dashi-ppt": {
+      "commit": "d2b75389ca056a3a8fb5b997b79a098acce0c189",
+      "computedHash": "4da143dc5a0c329823fe268664e378d59b3c1ba741362e6c539c63e861d9be52",
+      "skillPath": "skills/dashi-ppt/SKILL.md",
+      "source": "chuspeeism/dashi-ppt-skill",
+      "sourceType": "github"
+    },
+    "guizang-ppt-skill": {
+      "commit": "93d21bf4a73a851907a6eb00acbf30618236667a",
+      "computedHash": "ebf272b61791006677201b6fe8c299d2d2dd2957a3ecf8c128221a1e39fb4d31",
+      "skillPath": "SKILL.md",
+      "source": "op7418/guizang-ppt-skill",
+      "sourceType": "github"
+    },
+    "huashu-design": {
+      "commit": "7f14033606351ad4eeec8596d94312f0b52a937d",
+      "computedHash": "1f4b1a38923a7d32b2a2c28d0b249cf76729b77ffe4f30122ed46a7dc08395c7",
+      "skillPath": "huashu-design/SKILL.md",
+      "source": "alchaincyf/huashu-skills",
+      "sourceType": "github"
+    },
+    "quarkdown": {
+      "commit": "aa409415f65a346a41f915fdf749f3ec98d0b87c",
+      "computedHash": "c1e0e11e56dd8c0c23ff0cafef7d83c5c0855e9f17f42163ecbe43abdce2a3ea",
+      "skillPath": "skills/quarkdown/SKILL.md",
+      "source": "iamgio/quarkdown",
+      "sourceType": "github"
+    },
+    "release-skills": {
+      "commit": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c",
+      "computedHash": "e412ff2cda2ef6cd7ea9827d33e80911d19018bd317ca35b01b0703fb1d2b2e8",
+      "skillPath": ".claude/skills/release-skills/SKILL.md",
+      "source": "JimLiu/baoyu-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
